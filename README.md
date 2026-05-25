@@ -21,18 +21,30 @@
 ## 项目结构
 
 ```text
+## 项目结构
+
+```text
 foundation01-python/
+│
+├── api/
+│   ├── __init__.py
+│   ├── config.py              # 配置读取
+│   ├── health_router.py       # 健康检查接口
+│   ├── logging_config.py      # 日志配置
+│   ├── routers.py             # 学习记录 CRUD 接口
+│   └── schemas.py             # Pydantic 请求/响应模型
 │
 ├── learning/
 │   ├── __init__.py
-│   ├── models.py
-│   ├── service.py
-│   └── storage.py
+│   ├── models.py              # 学习记录类
+│   ├── service.py             # 业务逻辑
+│   └── storage.py             # JSON 文件读写
 │
-├── main.py
-├── requirements.txt
-├── .gitignore
-└── README.md
+├── api_main.py                # FastAPI 应用入口
+├── main.py                    # Python 基础练习入口
+├── requirements.txt           # 项目依赖
+├── README.md
+└── .gitignore
 ```
 
 ## 运行方式

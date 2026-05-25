@@ -3,4 +3,3 @@ __pycache__/
 *.pyc
 .env
 learning_log.json
-main.py
